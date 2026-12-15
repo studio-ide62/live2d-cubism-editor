@@ -74,3 +74,4 @@ Yes. Realtime preview stays active while you move meshes, paint weights, or adju
 Live2D and Cubism Editor are trademarks of Live2D Inc. This page distributes the official Windows build of Cubism Editor and does not modify the installer. Version numbers and release dates reflect published releases from Live2D Inc.
 
 <!-- m:d50bef2e05 -->
+
